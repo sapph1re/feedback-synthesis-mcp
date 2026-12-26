@@ -1,6 +1,8 @@
 # Feedback Synthesis MCP
 
 [![MCP.Directory](https://img.shields.io/badge/MCP.Directory-listed-blue)](https://mcp.directory/servers?q=feedback-synthesis-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sapph1re-feedback-synthesis-mcp-023deebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sapph1re-feedback-synthesis-mcp-023deebb)
+
 
 > Customer feedback intelligence for AI agents and developers. Synthesize GitHub Issues, Hacker News threads, and App Store reviews into ranked pain clusters with evidence links. Pay-per-call via x402 micropayments — no signup required.
 
